@@ -1,21 +1,21 @@
 {
   "n": 980,
   "coefficients": {
-    "form": 0.3573524064735398,
-    "win_chance": 1.6683514782325308,
-    "intl": -0.09774594406944971,
-    "intl_form": 0.059981919206740106,
-    "intl_region": 0.6260471217182724,
-    "champ_edge": 0.34961498760390153,
-    "champ_experience": 0.012101082018381417
+    "form": 0.35729119412703564,
+    "win_chance": 1.6678545872562465,
+    "intl": -0.09778661162721469,
+    "intl_form": 0.06045219170837901,
+    "intl_region": 0.6255469451743791,
+    "champ_edge": 0.34982685670120234,
+    "champ_experience": 0.012116564767959748
   },
   "mae": {
-    "model": 0.9514090681335609,
-    "without_champion_history": 0.9613747200243998,
-    "everyone_average": 1.0087125719853158
+    "model": 0.9550572100661137,
+    "without_champion_history": 0.9647235443268322,
+    "everyone_average": 1.009119473876507
   },
   "correlation": {
-    "model": 0.2992473639442791,
-    "without_champion_history": 0.26538794148532807
+    "model": 0.2879988399453806,
+    "without_champion_history": 0.25335630383766916
   }
 }

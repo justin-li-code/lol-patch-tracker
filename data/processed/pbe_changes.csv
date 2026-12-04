@@ -7,7 +7,7 @@ patch,champion,champ_key,verdict,score,weighted,n_lines,n_buff_lines,n_nerf_line
 26.24,Leona,leona,nerf,-0.75,-0.616,1,0,1,False,True,,pbe
 26.24,Ziggs,ziggs,buff,0.75,0.62,1,1,0,False,False,,pbe
 26.24,Kai'Sa,kaisa,nerf,-0.75,-3.614,6,0,6,False,False,,pbe
-26.24,Akshan,akshan,buff,0.75,1.439,2,2,0,False,False,,pbe
+26.24,Akshan,akshan,buff,0.75,0.796,1,1,0,False,False,,pbe
 26.24,Briar,briar,nerf,-0.75,-0.639,1,0,1,False,False,,pbe
 26.24,Ekko,ekko,nerf,-0.75,-0.611,1,0,1,False,True,,pbe
 26.24,Ivern,ivern,buff,0.375,1.411,4,3,1,False,False,,pbe

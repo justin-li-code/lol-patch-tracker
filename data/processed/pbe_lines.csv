@@ -22,7 +22,6 @@ patch,champion,champ_key,ability,stat,before,after,text,direction,magnitude,cont
 26.24,Akshan,akshan,AkshanE,Base Damage,8/16/24/32/40,12/21/30/39/48,Base Damage: 8/16/24/32/40 ⇒ 12/21/30/39/48,1.0,0.29625,
 26.24,Akshan,akshan,AkshanE,On Hit Damage Reduction,0.25,,On Hit Damage Reduction: removed,0.0,0.0,
 26.24,Akshan,akshan,AkshanE,On Hit Ratio,,0.3,On Hit Ratio: new (0.3),0.0,0.0,
-26.24,Akshan,akshan,AkshanQ,AD Ratio,0.7,0.8,AD Ratio: 0.7 ⇒ 0.8,1.0,0.142857142857143,
 26.24,Akshan,akshan,AkshanR,On Hit Ratio,,0.3,On Hit Ratio: new (0.3),0.0,0.0,
 26.24,Briar,briar,BriarE,Wall Hit Base Damage,140/215/290/365/440,120/185/250/315/380,Wall Hit Base Damage: 140/215/290/365/440 ⇒ 120/185/250/315/380,-1.0,0.1387345997588662,
 26.24,Ekko,ekko,Base Stats,Health regen,1.8,1.6,Health regen: 1.8 ⇒ 1.6,-1.0,0.11111111111111108,

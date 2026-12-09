@@ -1,5 +1,5 @@
 {
-  "target_patch": "26.23",
+  "target_patch": "26.24",
   "base_patch": "26.17",
   "n_transitions": 13,
   "n_rows": 1612

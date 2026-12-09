@@ -1,10 +1,10 @@
 {
   "live_version": "16.23",
-  "pbe_version": "16.24",
+  "pbe_version": "17.1",
   "live_patch": "26.23",
-  "pbe_patch": "26.24",
-  "n_champions": 15,
+  "pbe_patch": "27.1",
+  "n_champions": 34,
   "base_patch": "26.17",
   "missing_notes": [],
-  "updated": "2026-12-04 01:44"
+  "updated": "2026-12-08 19:51"
 }

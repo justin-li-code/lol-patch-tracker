@@ -1,4 +1,5 @@
 patch,champion,champ_key,ability,stat,before,after,text,direction,magnitude,context
+27.1,Sion,sion,SionQ,Monster Ratio,165,125,Monster Ratio: 165 ⇒ 125,-1.0,0.24242424242424243,
 27.1,Tryndamere,tryndamere,Base Stats,Armor per level,4.8,5.1,Armor per level: 4.8 ⇒ 5.1,1.0,0.062499999999999965,
 27.1,Tryndamere,tryndamere,Base Stats,Magic resist per level,2.05,2.15,Magic resist per level: 2.05 ⇒ 2.15,1.0,0.0487804878048781,
 27.1,Jax,jax,Base Stats,Armor per level,4.2,4.5,Armor per level: 4.2 ⇒ 4.5,1.0,0.07142857142857138,

@@ -1,4 +1,5 @@
 patch,champion,champ_key,verdict,score,weighted,n_lines,n_buff_lines,n_nerf_lines,pro_targeted,base_stats,context,source
+27.1,Sion,sion,nerf,-0.75,-0.742,1,0,1,False,False,,pbe
 27.1,Tryndamere,tryndamere,buff,0.75,1.111,2,2,0,False,True,,pbe
 27.1,Jax,jax,buff,0.75,1.12,2,2,0,False,True,,pbe
 27.1,Cho'Gath,chogath,buff,0.75,1.077,2,2,0,False,True,,pbe

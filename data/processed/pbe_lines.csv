@@ -51,5 +51,7 @@ patch,champion,champ_key,ability,stat,before,after,text,direction,magnitude,cont
 27.1,Sett,sett,Base Stats,Health per level,114,119,Health per level: 114 ⇒ 119,1.0,0.043859649122807015,
 27.1,Gwen,gwen,Base Stats,Armor per level,4.9,5.2,Armor per level: 4.9 ⇒ 5.2,1.0,0.061224489795918324,
 27.1,Gwen,gwen,Base Stats,Magic resist per level,2.05,2.15,Magic resist per level: 2.05 ⇒ 2.15,1.0,0.0487804878048781,
+27.1,Nilah,nilah,Base Stats,Armor per level,4.2,4.5,Armor per level: 4.2 ⇒ 4.5,1.0,0.07142857142857138,
+27.1,Nilah,nilah,Base Stats,Magic resist per level,2.05,2.15,Magic resist per level: 2.05 ⇒ 2.15,1.0,0.0487804878048781,
 27.1,Zaahen,zaahen,Base Stats,Attack damage per level,4,4.1,Attack damage per level: 4 ⇒ 4.1,1.0,0.02499999999999991,
 27.1,Zaahen,zaahen,Base Stats,Health per level,114,119,Health per level: 114 ⇒ 119,1.0,0.043859649122807015,

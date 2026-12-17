@@ -18,4 +18,5 @@ patch,champion,champ_key,verdict,score,weighted,n_lines,n_buff_lines,n_nerf_line
 27.1,Yone,yone,buff,0.75,1.114,2,2,0,False,True,,pbe
 27.1,Sett,sett,buff,0.75,1.069,2,2,0,False,True,,pbe
 27.1,Gwen,gwen,buff,0.75,1.11,2,2,0,False,True,,pbe
+27.1,Nilah,nilah,buff,0.75,1.12,2,2,0,False,True,,pbe
 27.1,Zaahen,zaahen,buff,0.75,1.069,2,2,0,False,True,,pbe
